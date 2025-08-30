@@ -1,0 +1,6 @@
+name: DybroLevelSystem
+version: '1'
+main: user.nicolaidybro.dybroLevelSystem.DybroLevelSystem
+api-version: '1.21'
+authors: [ Nicolai Dybro ]
+website: https://nicolaidybro.com/
